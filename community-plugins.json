@@ -82479,5 +82479,12 @@
     "author": "markuslitz",
     "description": "Visual cookbook, live portion scaling, local URL recipe importer, and shopping list integration for Markdown recipes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "markuslitz/obsidian-recipio"
+  },
+  {
+    "id": "math-inline",
+    "name": "Math Inline",
+    "author": "Jeremiah",
+    "description": "Type math the way you think, end with '=', and accept the ghost answer. Summarize Markdown tables.",
+    "repo": "extrodash/math-inline"
   }
 ]
